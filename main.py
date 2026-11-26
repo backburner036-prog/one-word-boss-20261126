@@ -12,6 +12,8 @@ from pathlib import Path
 WORD = "Slacktator"  # Slack + dictator: the boss who rules through Slack,
 # demanding instant replies. Top-1: funny 5, true 5, fresh 5 (see
 # CANDIDATES.md). 10 characters, no hyphen, no space, capital first only.
+# Kept as a module constant so the entry text has exactly one source of truth.
+# Gate: 1-30 chars, one word — 10 chars here, well inside the limit.
 
 
 def main() -> None:
